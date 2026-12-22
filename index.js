@@ -80,6 +80,10 @@ let quotes  = [
     {
         qid:"ADVICE # 129",
         block:'"Do what you can, with what you have, where you are."'
+    },
+    {
+        qid:"ADVICE # 130",
+        block:'"Keep your face to the sunshine and you cannot see a shadow."'
     }
 
 ]
