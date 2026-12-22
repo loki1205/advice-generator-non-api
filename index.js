@@ -76,6 +76,10 @@ let quotes  = [
     {
         qid:"FACT # 143",
         block:'"I Love You Divya"'
+    },
+    {
+        qid:"ADVICE # 129",
+        block:'"Do what you can, with what you have, where you are."'
     }
 
 ]
@@ -83,7 +87,7 @@ let quotes  = [
 
 
 document.getElementById("dice-section").onclick = function(){
-    let random = Math.floor((Math.random() * 19) + 0);
+    let random = Math.floor((Math.random() * quotes.length) + 0);
     adviceNo.textContent = quotes[random].qid;
     quote.textContent = quotes[random].block;
 }
